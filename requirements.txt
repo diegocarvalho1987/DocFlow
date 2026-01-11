@@ -1,0 +1,6 @@
+customtkinter>=5.2
+pillow>=10.0
+openpyxl>=3.0
+keyring>=24.0.0
+pywin32; platform_system=="Windows"
+

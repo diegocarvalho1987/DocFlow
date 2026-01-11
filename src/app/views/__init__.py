@@ -1,0 +1,5 @@
+"""
+View components for GUI
+"""
+
+
